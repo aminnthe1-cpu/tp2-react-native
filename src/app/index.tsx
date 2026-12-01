@@ -1,6 +1,6 @@
 
-import ProductScreen from '../screens/ProductScreen';
+import ProductDetailsScreen from '../screens/ProductDetailsScreen';
 
 export default function HomeScreen() {
-  return <ProductScreen />;
+  return <ProductDetailsScreen />;
 }
